@@ -1,4 +1,4 @@
-# Welcome to the OpenTracks-Winter-SOEN-6431_2024!
+
 
 ## Concordia University
 SOEN 6431 - Software Comprehension and Maintainance, Winter 2024
